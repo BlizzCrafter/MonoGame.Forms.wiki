@@ -11,7 +11,7 @@ Get the GraphicsDevice.
  (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="82c81906-5328-762d-bcc1-bc53f9ad8953">Services</a></td><td>
 Get the ServiceContainer.
  (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="3af18f31-0355-18ac-19bc-bd54f5296cb4">SwapChainRenderTarget</a></td><td>
-A swap chain used for rendering to a secondary GameWindow. 
+A swap chain used for rendering to a secondary GameWindow. Note: When working with different <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>, you need to set the current render target back to the <a href="3af18f31-0355-18ac-19bc-bd54f5296cb4">SwapChainRenderTarget</a> as this is the real 'Back Buffer'. 'GraphicsDevice.SetRenderTarget(null)' will NOT work as you are doing usally in MonoGame. Instead use 'GraphicsDevice.SetRenderTarget(SwapChainRenderTarget)'. Otherwise you will see only a black control window. 
 
 ## Remarks
 This is an extension and not part of stock XNA. It is currently implemented for Windows and DirectX only.
