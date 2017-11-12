@@ -3,7 +3,7 @@
 
 Override this basic intitializing method in your custom class to create your own initializing logic.
 
-**Namespace:**&nbsp;<a href="0e732159-5c83-72a0-ba31-6e6659d34a21">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.0.6525.9999 (1.0.0.0)
+**Namespace:**&nbsp;<a href="0e732159-5c83-72a0-ba31-6e6659d34a21">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.0.6525.10845 (1.0.0.0)
 
 ## Syntax
 
