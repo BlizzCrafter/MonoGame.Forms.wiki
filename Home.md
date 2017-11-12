@@ -1,7 +1,7 @@
 # MonoGame.Forms Namespace
  
 
-MonoGame.Forms is the easiest way of integrating a MonoGame render window to your Windows Forms project. It should make your life much easier, when you are about to create your own editor environment.
+MonoGame.Forms is the easiest way of integrating a MonoGame render window to your Windows Forms project. It should make your life much easier, when you want to create your own editor environment.
 
 
 ## Classes
