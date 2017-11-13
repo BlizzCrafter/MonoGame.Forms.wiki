@@ -3,7 +3,7 @@
 
 Basic initializing.
 
-**Namespace:**&nbsp;<a href="8f23f06b-3612-edfa-0d1a-0a586d1c5911">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.0.6525.11829 (1.0.0.0)
+**Namespace:**&nbsp;<a href="8f23f06b-3612-edfa-0d1a-0a586d1c5911">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.2.6527.155 (1.0.0.0)
 
 ## Syntax
 
