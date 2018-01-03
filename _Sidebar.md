@@ -41,6 +41,7 @@
       - [GraphicsDeviceControl Properties](1f11cc5e-affc-6e6e-d5c2-60a36ef3461e)
         - [GraphicsDeviceControl.AlwaysEnableKeyboardInput Property](1efcb78e-8f77-d2b4-fe5a-5fb1effe01e6)
         - [GraphicsDeviceControl.GraphicsDevice Property](626be498-0e97-5a36-0417-889298b3797b)
+        - [GraphicsDeviceControl.GraphicsProfile Property](a4e5264b-8a93-f334-2f2a-61f232ea33dd)
         - [GraphicsDeviceControl.Services Property](82c81906-5328-762d-bcc1-bc53f9ad8953)
         - [GraphicsDeviceControl.SwapChainRenderTarget Property](3af18f31-0355-18ac-19bc-bd54f5296cb4)
       - [GraphicsDeviceControl Methods](2eb5c5c3-5b5a-95ee-0f9a-a4ab35af8161)
