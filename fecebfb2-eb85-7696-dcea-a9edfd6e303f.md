@@ -3,7 +3,7 @@
 
 Show or hide the 'cam position' of the corresponding control / window.
 
-**Namespace:**&nbsp;<a href="e43a6d13-bccd-e8ed-0a18-1b1a3547310d">MonoGame.Forms</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.5.7.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="e43a6d13-bccd-e8ed-0a18-1b1a3547310d">MonoGame.Forms</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.0.0 (1.0.0.0)
 
 ## Syntax
 
