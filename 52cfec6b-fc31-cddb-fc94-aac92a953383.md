@@ -17,6 +17,8 @@ The <a href="5d951285-f30c-49cd-61f0-403145659820">DrawService</a> of the <a hre
 Get the GraphicsDevice.
  (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="a4e5264b-8a93-f334-2f2a-61f232ea33dd">GraphicsProfile</a></td><td>
 Set the <a href="http://msdn2.microsoft.com/en-us/library/ff434167" target="_blank">GraphicsProfile</a> in the property grid during Design-Time (HiDef or Reach). You shouldn't change this during Run-Time!
+ (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="9a155b0c-bbee-66c3-8aa7-f8729e0439d7">IsMouseInsideControl</a></td><td>
+Returns true when the mouse cursor is inside the control.
  (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="82c81906-5328-762d-bcc1-bc53f9ad8953">Services</a></td><td>
 Get the ServiceContainer.
  (Inherited from <a href="770e635d-4558-8f1d-4b1f-0020f03cd5ee">GraphicsDeviceControl</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="3af18f31-0355-18ac-19bc-bd54f5296cb4">SwapChainRenderTarget</a></td><td>
