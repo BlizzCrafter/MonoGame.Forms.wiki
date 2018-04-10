@@ -3,7 +3,7 @@
 
 If enabled the Keyboard input will work even if the current control has no focus (mouse cursor is outside of the control).
 
-**Namespace:**&nbsp;<a href="8f23f06b-3612-edfa-0d1a-0a586d1c5911">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.5.0 (1.6.5.0)
+**Namespace:**&nbsp;<a href="8f23f06b-3612-edfa-0d1a-0a586d1c5911">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.5.1 (1.6.5.1)
 
 ## Syntax
 
