@@ -1,7 +1,7 @@
 # GraphicsDeviceControl.OnMouseEnter Method 
  
 
-**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.5.2 (1.6.5.2)
+**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.5.3 (1.6.5.3)
 
 ## Syntax
 

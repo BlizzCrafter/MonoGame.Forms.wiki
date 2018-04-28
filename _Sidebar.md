@@ -43,6 +43,7 @@
         - [GraphicsDeviceControl.SwapChainRenderTarget Property](671B92F5)
       - [GraphicsDeviceControl Methods](55C75445)
         - [GraphicsDeviceControl.Draw Method](9B767D39)
+        - [GraphicsDeviceControl.GetClampedMultisampleCount Method](3C677E42)
         - [GraphicsDeviceControl.Initialize Method](F09A08E1)
         - [GraphicsDeviceControl.OnClientSizeChanged Method](228A0A0)
         - [GraphicsDeviceControl.OnMouseEnter Method](3FBAC4EC)
