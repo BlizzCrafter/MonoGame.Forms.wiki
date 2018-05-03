@@ -85,6 +85,7 @@
         - [GFXService.FontHeight Property](20E50679)
         - [GFXService.GetAbsoluteMousePosition Property](972E1763)
         - [GFXService.GetCurrentMultiSampleCount Property](C7426206)
+        - [GFXService.GetFrameRate Property](EF99DE96)
         - [GFXService.GetRelativeMousePosition Property](577C2360)
         - [GFXService.graphics Property](D73F610D)
         - [GFXService.Pixel Property](6A257455)
