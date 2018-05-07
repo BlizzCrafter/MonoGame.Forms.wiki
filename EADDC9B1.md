@@ -6,7 +6,7 @@ A swap chain used for rendering to a secondary GameWindow. Note: When working wi
 ## Remarks
 This is an extension and not part of stock XNA. It is currently implemented for Windows and DirectX only.
 
-**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.6.2 (1.6.6.2)
+**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.7.0 (1.6.7.0)
 
 ## Syntax
 

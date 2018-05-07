@@ -3,7 +3,7 @@
 
 Gets or Sets the absolute Position value of the camera.
 
-**Namespace:**&nbsp;<a href="89240593">MonoGame.Forms.Components</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.6.2 (1.6.6.2)
+**Namespace:**&nbsp;<a href="89240593">MonoGame.Forms.Components</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.7.0 (1.6.7.0)
 
 ## Syntax
 
