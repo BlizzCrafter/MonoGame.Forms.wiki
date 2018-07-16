@@ -16,8 +16,9 @@ Automatically uses the <a href="http://msdn2.microsoft.com/en-us/library/bb19791
 Everything between `BeginRenderTarget()` and `EndRenderTarget()` will be drawn to the <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="43ACF8A8">DisableRenderTargets</a></td><td>
 Disable all custom <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>'s hold by the <a href="ADAA9059">GFXService.RenderTargetManager</a>, before they becoming reactivated after 500 milliseconds.
- (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="4845A833">Dispose</a></td><td>
-Disposes the contents of this update service.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="77CE6749">Draw</a></td><td>
+ (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="77FD7A45">Dispose</a></td><td>
+Disposes the contents of this service.
+ (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="77CE6749">Draw</a></td><td>
 Override this basic drawing method in your custom class to create your own drawing logic. This basic implementation just clears the background color of the draw control in the predefined color: <a href="FA363627">BackgroundColor</a> and updates the FrameCounter, which shows the current FPS of the window / control.
  (Overrides <a href="3428D55">GFXService.Draw()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="FD1DBF38">DrawDisplay</a></td><td>
 Draws the integrated display.
@@ -29,9 +30,9 @@ Use this to end the <a href="http://msdn2.microsoft.com/en-us/library/bb199034" 
 Everything between `BeginRenderTarget()` and `EndRenderTarget()` will be drawn to the <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="4194D730">Initialize</a></td><td>
 Override this basic intitializing method in your custom class to create your own initializing logic.
- (Overrides <a href="A7D42334">GFXService.Initialize()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="DA9FAADF">InitializeGFX</a></td><td>
+ (Overrides <a href="A7D42334">GFXService.Initialize()</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="15F0D177">InitializeGFX_DX</a></td><td>
 Initializes the GFX system, which contains basic MonoGame functionality.
- (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="F8CB8FA0">MoveCam</a></td><td>
+ (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="8A8BD183">InitializeGFX_GL</a></td><td> (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="F8CB8FA0">MoveCam</a></td><td>
 Move the camera by the value defined in the parameter amount.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="61CD2635">ResetCam</a></td><td>
 Resets all the values from the camera component to their defaults.

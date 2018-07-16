@@ -1,12 +1,9 @@
 # GFXService.SwapChainRenderTarget Property 
  
 
-A swap chain used for rendering to a secondary GameWindow. Note: When working with different <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>, you need to set the current render target back to the SwapChainRenderTarget as this is the real 'Back Buffer'. 'GraphicsDevice.SetRenderTarget(null)' will NOT work as you are doing usally in MonoGame. Instead use 'GraphicsDevice.SetRenderTarget(SwapChainRenderTarget)'. Otherwise you will see only a black control window. 
+A swap chain used for rendering to a secondary GameWindow. Note: When working with different <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>, you need to set the current render target back to the SwapChainRenderTarget as this is the real 'Back Buffer'. 'GraphicsDevice.SetRenderTarget(null)' will NOT work as you are doing usally in MonoGame. Instead use 'GraphicsDevice.SetRenderTarget(SwapChainRenderTarget)'. Otherwise you will see only a black control window.
 
-## Remarks
-This is an extension and not part of stock XNA. It is currently implemented for Windows and DirectX only.
-
-**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.7.2 (1.6.7.2)
+**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.0.0.0 (2.0.0.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.0.0.0 (2.0.0.0)<br />
 
 ## Syntax
 

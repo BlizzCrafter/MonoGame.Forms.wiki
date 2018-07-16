@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="AF10D68A">GameControl</a> class
 
-**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms (in MonoGame.Forms.dll) Version: 1.6.7.2 (1.6.7.2)
+**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.0.0.0 (2.0.0.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.0.0.0 (2.0.0.0)<br />
 
 ## Syntax
 
