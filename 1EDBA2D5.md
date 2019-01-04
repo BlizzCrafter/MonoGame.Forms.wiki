@@ -6,11 +6,7 @@ The <a href="89D0F342">GraphicsDeviceControl</a> type exposes the following memb
 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="F1FF7F99">AlwaysEnableKeyboardInput</a></td><td>
-If enabled the Keyboard input will work even if the current control has no focus (mouse cursor is outside of the control).</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="5EE93A47">AutomaticInvalidation</a></td><td>
-"true" if you want the editor view automatically updates itself. Set this to "false" to update the editor view manually by calling "Invalidate()" on a custom control. 
-
-## Remarks
-This option is useful when you are using a MonoGame.Forms render control inside a NodeGraphEditor for example and you don't want to block the whole NodeGraph with the invalidations taking place here.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="12077A6">BackColor</a></td><td>
+If enabled the Keyboard input will work even if the current control has no focus (mouse cursor is outside of the control).</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="12077A6">BackColor</a></td><td>
 Set the background color of this Control in the designer.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="4A363728">DrawInterval</a></td><td /></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="2574C84D">ForeColor</a></td><td>
 Set the foreground color of this Control in the designer.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="81ADF87E">GraphicsDevice</a></td><td>
 Get the GraphicsDevice.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="7D1C983F">GraphicsProfile</a></td><td>
