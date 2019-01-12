@@ -146,6 +146,7 @@
       - [InvalidationService Events](7D2A44BC)
     - [MonoGameService Class](1AC7C937)
       - [MonoGameService Properties](AE92D8B7)
+        - [MonoGameService.GameTime Property](31866D5B)
       - [MonoGameService Methods](53CE6396)
         - [MonoGameService.Draw Method](C7E40C7B)
         - [MonoGameService.Initialize Method](B65F0E78)

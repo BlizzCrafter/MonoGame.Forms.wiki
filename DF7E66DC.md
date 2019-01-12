@@ -3,7 +3,7 @@
 
 Everything between `BeginAntialising()` and `EndAntialising()` will be affected by MSAA.
 
-**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.2.0.0 (2.2.0.0)
+**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assembly:**&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.2.1.0 (2.2.1.0)
 
 ## Syntax
 
