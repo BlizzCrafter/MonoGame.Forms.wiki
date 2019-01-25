@@ -18,6 +18,7 @@
       - [GameControl Methods](3F17F6B2)
         - [GameControl.Draw Method](1F8772EB)
         - [GameControl.Initialize Method](9E7A0B92)
+        - [GameControl.RunFrames Method](72D6A84F)
         - [GameControl.RunOneFrame Method](30AE2976)
         - [GameControl.Update Method](7487D562)
       - [GameControl Events](78BDA73D)
