@@ -38,6 +38,8 @@ The <a href="http://msdn2.microsoft.com/en-us/library/bb197329" target="_blank">
 Returns true when the mouse cursor is inside the control.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="6A257455">Pixel</a></td><td>
 A plain white pixel mainly to draw the background of the integrated display, but you can also use it in your custom control.
+ (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="BDBDE1C5">ResourceContent</a></td><td>
+The <a href="http://msdn2.microsoft.com/en-us/library/bb198710" target="_blank">ResourceContentManager</a> is for loading custom content from a resource file.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="B3779D4C">services</a></td><td>
 The <a href="http://msdn2.microsoft.com/en-us/library/bb197028" target="_blank">GameServiceContainer</a>.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="73D0A946">SetDisplayStyle</a></td><td>

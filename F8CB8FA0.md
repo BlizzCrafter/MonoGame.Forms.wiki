@@ -3,7 +3,7 @@
 
 Move the camera by the value defined in the parameter amount.
 
-**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.3.1.0 (2.3.1.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.1.0 (2.3.1.0)<br />
+**Namespace:**&nbsp;<a href="3843E6B1">MonoGame.Forms.Services</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.3.2.0 (2.3.2.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.2.0 (2.3.2.0)<br />
 
 ## Syntax
 

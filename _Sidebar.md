@@ -105,6 +105,7 @@
         - [GFXService.graphics Property](D73F610D)
         - [GFXService.IsMouseInsideControl Property](98B012A9)
         - [GFXService.Pixel Property](6A257455)
+        - [GFXService.ResourceContent Property](BDBDE1C5)
         - [GFXService.services Property](B3779D4C)
         - [GFXService.SetDisplayStyle Property](73D0A946)
         - [GFXService.ShowCamPosition Property](3654AF18)
