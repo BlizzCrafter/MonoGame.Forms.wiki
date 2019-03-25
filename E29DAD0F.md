@@ -22,7 +22,8 @@ Everything between `BeginRenderTarget()` and `EndRenderTarget()` will be drawn t
 Basic initializing service.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="15F0D177">InitializeGFX_DX</a></td><td>
 Initializes the GFX system, which contains basic MonoGame functionality.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="8A8BD183">InitializeGFX_GL</a></td><td /></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="F8CB8FA0">MoveCam</a></td><td>
 Move the camera by the value defined in the parameter amount.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="61CD2635">ResetCam</a></td><td>
-Resets all the values from the camera component to their defaults.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="5419DC95">Update</a></td><td>
+Resets all the values from the camera component to their defaults.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="D04B041C">ResourceContentManagerInitialize</a></td><td>
+Initializes a custom ResourceContentManager.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="5419DC95">Update</a></td><td>
 Basic updating service.</td></tr></table>&nbsp;
 <a href="#gfxservice-methods">Back to Top</a>
 

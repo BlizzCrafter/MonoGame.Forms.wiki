@@ -129,6 +129,7 @@
         - [GFXService.InitializeGFX_GL Method](8A8BD183)
         - [GFXService.MoveCam Method](F8CB8FA0)
         - [GFXService.ResetCam Method](61CD2635)
+        - [GFXService.ResourceContentManagerInitialize Method](D04B041C)
         - [GFXService.Update Method](5419DC95)
       - [GFXService Events](69283F0A)
         - [GFXService.RenderTargetsRefreshed Event](92C58323)
