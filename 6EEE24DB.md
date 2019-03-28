@@ -34,8 +34,6 @@ Get the internal <a href="ADAA9059">GFXService.RenderTargetManager</a>.
 When working with custom <a href="http://msdn2.microsoft.com/en-us/library/bb198676" target="_blank">RenderTarget2D</a>'s, it's strongly recomended to create these render targets with this RenderTargetManager, because they will updated automatically when the client size or the multi sample count changes.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="D73F610D">graphics</a></td><td>
 The <a href="http://msdn2.microsoft.com/en-us/library/bb197329" target="_blank">GraphicsDevice</a>.
- (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="98B012A9">IsMouseInsideControl</a></td><td>
-Returns true when the mouse cursor is inside the control.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="6A257455">Pixel</a></td><td>
 A plain white pixel mainly to draw the background of the integrated display, but you can also use it in your custom control.
  (Inherited from <a href="3A4C800C">GFXService</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="BDBDE1C5">ResourceContent</a></td><td>
