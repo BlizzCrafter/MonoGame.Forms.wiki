@@ -3,7 +3,7 @@
 
 Updates related Editor services when the <a href="http://msdn2.microsoft.com/en-us/library/k413bhbc" target="_blank">ClientSize</a> changes.
 
-**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.3.5.0 (2.3.5.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.5.0 (2.3.5.0)<br />
+**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assemblies:**&nbsp;&nbsp;MonoGame.Forms.DX (in MonoGame.Forms.DX.dll) Version: 2.3.6.0 (2.3.6.0)<br />&nbsp;&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.6.0 (2.3.6.0)<br />
 
 ## Syntax
 
