@@ -13,6 +13,7 @@
       - [Camera2D Methods](A4BB1DCF)
         - [Camera2D.GetTransformation Method](6281C540)
         - [Camera2D.Move Method](E702C062)
+        - [Camera2D.SetDefaultsFromCurrent Method](A27C18C7)
   - [MonoGame.Forms.Controls Namespace](11BD4625)
     - [GameControl Class](AF10D68A)
       - [GameControl Constructor](7CCEFC5E)
