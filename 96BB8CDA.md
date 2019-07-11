@@ -1,7 +1,7 @@
 # GraphicsDeviceControl.OnKeyUp Method 
  
 
-**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.7.0 (2.3.7.0)
+**Namespace:**&nbsp;<a href="11BD4625">MonoGame.Forms.Controls</a><br />**Assembly:**&nbsp;MonoGame.Forms.GL (in MonoGame.Forms.GL.dll) Version: 2.3.8.0 (2.3.8.0)
 
 ## Syntax
 
