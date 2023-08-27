@@ -6,6 +6,9 @@
 ## Namespaces
 <table>
 <tr>
+<td><a href="CA0627BF">MonoGame.Forms.NET</a></td>
+<td></td></tr>
+<tr>
 <td><a href="FB685A39">MonoGame.Forms.NET.Components</a></td>
 <td></td></tr>
 <tr>
