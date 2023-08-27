@@ -10,7 +10,7 @@ Note: this class provides no game loop. Only the <a href="73D38A77">MonoGameServ
 
 ## Definition
 **Namespace:** <a href="404B86E1">MonoGame.Forms.NET.Services</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#

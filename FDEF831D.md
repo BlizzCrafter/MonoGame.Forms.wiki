@@ -10,7 +10,7 @@ This game loop control is useful as a window, which needs a classical game loop 
 
 ## Definition
 **Namespace:** <a href="151824ED">MonoGame.Forms.NET.Controls</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#
@@ -127,14 +127,20 @@ This could be helpful if some update mechanics are needing longer to update but 
 ## Events
 <table>
 <tr>
+<td><a href="7FBFF338">ComponentState</a></td>
+<td>Subscribe to get Update and Draw event info for all GameComponents (IUpdatable, IDrawable).<br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
+<tr>
+<td><a href="1486FF9B">ControlState</a></td>
+<td>Subscribe to get Update and Draw event info for this MonoGameControl.</td></tr>
+<tr>
 <td><a href="6EA02E24">MultiSampleCountRefreshed</a></td>
 <td>Subscribe to this event to react to MultiSampleCount changes in your custom controls.<br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
 <tr>
 <td><a href="91344B64">OnMouseWheelDownwards</a></td>
-<td><br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
+<td>Scroll the mouse wheel downwards to trigger this event.<br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
 <tr>
 <td><a href="6A69A421">OnMouseWheelUpwards</a></td>
-<td><br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
+<td>Scroll the mouse wheel upwards to trigger this event.<br />(Inherited from <a href="1B67C1D3">GraphicsDeviceControl</a>)</td></tr>
 </table>
 
 ## See Also

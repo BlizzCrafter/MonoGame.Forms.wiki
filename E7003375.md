@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="C677CD61">MonoGame.Forms.NET.Components.Interfaces</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#

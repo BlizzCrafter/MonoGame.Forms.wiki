@@ -7,7 +7,7 @@ Set the background color of this Control in the designer.
 
 ## Definition
 **Namespace:** <a href="151824ED">MonoGame.Forms.NET.Controls</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#

@@ -10,7 +10,7 @@ If you only want to remove your own ones, call `Components.Remove();` from your 
 
 ## Definition
 **Namespace:** <a href="404B86E1">MonoGame.Forms.NET.Services</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#

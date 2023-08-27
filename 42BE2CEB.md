@@ -7,7 +7,7 @@ The basic constructor.
 
 ## Definition
 **Namespace:** <a href="FB685A39">MonoGame.Forms.NET.Components</a>  
-**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.1.0
+**Assembly:** MonoGame.Forms.NET (in MonoGame.Forms.NET.dll) Version: 3.2.0
 
 **C#**
 ``` C#
